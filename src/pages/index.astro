@@ -43,11 +43,14 @@ const orgSchema = {
         </p>
 
         <div class="pf-hero-foot-row">
-          <p class="pf-body pf-hero-body">
-            We are architects and engineers. Our first product line —
-            <span style="color: var(--pf-terra);"> PatternHouse </span>
-            — is in development.
-          </p>
+          <div class="pf-hero-ph">
+            <p class="pf-body pf-hero-body">
+              We are architects and engineers. Our first product line —
+              <span style="color: var(--pf-terra);"> PatternHouse </span>
+              — is in development.
+            </p>
+            <a href="/patternhouse" target="_blank" rel="noopener" class="pf-btn">Explore PatternHouse ↗</a>
+          </div>
 
           <div class="pf-subscribe">
             <p class="pf-eyebrow pf-subscribe-label">
@@ -170,6 +173,13 @@ const orgSchema = {
   }
   @media (max-width: 768px) {
     .pf-hero-foot-row { grid-template-columns: 1fr; gap: 24px; }
+  }
+
+  .pf-hero-ph {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
   }
 
   .pf-subscribe {

@@ -98,16 +98,19 @@ const isActive = (href: string) =>
             <span class="pf-brand-word">PATTERNFORMS</span>
           </a>
 
-          <nav class="pf-nav" aria-label="Primary">
-            {navItems.map(n => (
-              <a
-                href={n.href}
-                class={`pf-nav-link${isActive(n.href) ? ' is-active' : ''}`}
-              >
-                {n.label}
-              </a>
-            ))}
-          </nav>
+          <div class="pf-header-right">
+            <nav class="pf-nav" aria-label="Primary">
+              {navItems.map(n => (
+                <a
+                  href={n.href}
+                  class={`pf-nav-link${isActive(n.href) ? ' is-active' : ''}`}
+                >
+                  {n.label}
+                </a>
+              ))}
+            </nav>
+            <a href="/patternhouse" target="_blank" rel="noopener" class="pf-btn pf-btn--ghost pf-header-cta">PatternHouse ↗</a>
+          </div>
 
           <!-- TODO: port hamburger + mobile menu as React island -->
 

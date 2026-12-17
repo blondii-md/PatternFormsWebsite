@@ -96,6 +96,14 @@ img { display: block; max-width: 100%; }
   background: var(--pf-terra);
 }
 
+.pf-header-right {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+.pf-header-cta { height: 36px; padding: 0 16px; white-space: nowrap; }
+@media (max-width: 768px) { .pf-header-cta { padding: 0 12px; } }
+
 .pf-hamburger {
   display: none;
   border: 0;
