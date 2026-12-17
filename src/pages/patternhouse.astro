@@ -1,6 +1,7 @@
 ---
 import PatternHouseLayout from '../layouts/PatternHouseLayout.astro';
-const web3formsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
+// Web3Forms access keys are public by design (they sit in the page HTML), so the key can live here.
+const web3formsKey = import.meta.env.PUBLIC_WEB3FORMS_KEY || 'b1c0d4ca-e22f-4465-81ec-5f40d4298894';
 ---
 <PatternHouseLayout
   title="PatternHouse · A house that arrives flat · PatternForms"
